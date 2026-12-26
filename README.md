@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Kyrylo 👋
 
-<!--
-**kirillgar724-max/kirillgar724-max** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**AI engineer** focused on **embeddings, LLM evaluation and fine-tuning**,
+with growing interest in **energy systems and physics-based modelling**.
 
-Here are some ideas to get you started:
+## What I work on
+- **AI engineering** — retrieval with embeddings (SigLIP, pgvector), structured VLM pipelines, quality-control gates for generated output.
+- **Energy** — power-system and energy-market modelling (learning: PyPSA, pandapower).
+- **Physics × ML** — simulation and physics-informed models.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+<!-- Fill in as soon as each repo is public. Keep one line per project: what it does + result. -->
+- 🔹 _project 1 — coming soon_
+- 🔹 _project 2 — coming soon_
+- 🔹 _project 3 — coming soon_
+
+## Open source
+<!-- Add merged PRs here as they land, e.g. "owner/repo#123 — short description". -->
+- Getting started: looking at `good first issue` in MTEB, PyPSA and LF Energy projects.
+
+## Looking for
+Open-source mentorship programs (GSoC, LFX Mentorship), research and
+engineering projects at the intersection of **AI × energy × physics**.
+
+📍 Ukraine · 🔗 [LinkedIn](https://www.linkedin.com/in/REPLACE-ME) · 📫 kirillgar724@gmail.com
